@@ -1,0 +1,53 @@
+.hero-section {
+  background: #2563eb; /* niebieskie tło na całą szerokość */
+  color: #ffffff;
+  padding: 96px 24px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.hero-container {
+  max-width: 1280px; /* treść nie szersza niż 1280px */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* dwie równe kolumny */
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.hero-text {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.hero-box {
+  border: 3px solid #ffffff;
+  border-radius: 48px; /* zaokrąglenie 48px */
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* na telefonie kolumny układają się jedna pod drugą */
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+  .hero-box {
+    min-height: 240px;
+  }
+}

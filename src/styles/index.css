@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Globalne ustawienia (:root) – tokeny z Figmy "PS Hi-Fi".
+  Tu zmieniasz wartości, a Tailwind bierze je przez tailwind.config.js
+  (np. klasa `bg-primary` używa zmiennej --primary).
+
+  Odstępy, zaokrąglenia, rozmiary czcionek i cień przycisku są takie same
+  jak domyślne w Tailwindzie, więc ich NIE powtarzamy tutaj
+  (np. rounded = 4px, rounded-2xl = 16px, text-base = 16/24px, max-w-7xl = 1280px).
+*/
+@layer base {
+  :root {
+    /* powierzchnie i tekst */
+    --background: #ffffff; /* color/bg/background */
+    --foreground: #0a0a0a; /* foreground */
+    --muted: #f5f5f5; /* color/bg/muted – tło elementu menu po najechaniu */
+    --muted-foreground: #404040; /* muted-foreground – opisy */
+    --popover: #ffffff; /* color/bg/popover – tło rozwijanych menu */
+    --ring: #008493; /* ring – obwódka fokusa */
+
+    /* marka (magenta) */
+    --primary: #b04090; /* button/primary/bg/default, color/icon/brand */
+    --primary-hover: #96367b; /* button/primary/bg/hover, color/text/link-hover */
+    --primary-active: #7c2d65; /* button/primary/bg/active */
+    --primary-foreground: #ffffff; /* button/primary/text/default */
+    --primary-soft: #e8d4e2; /* color/icon/bg-brand */
+
+    /* kategorie kursów: tło kafelka + kolor ikony */
+    --cat-3d: #fed6b8;
+    --cat-3d-foreground: #4d3119;
+    --cat-web: #cce1ff;
+    --cat-web-foreground: #003576;
+    --cat-dtp: #bbecd6;
+    --cat-dtp-foreground: #02432f;
+    --cat-marketing: #e5d8fe;
+    --cat-marketing-foreground: #650dae;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
